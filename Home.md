@@ -53,7 +53,7 @@ time.sleep(10)
 
 ![image](https://github.com/giridharan-6701/VPN_ASSIGNMENT/assets/94190302/7b2c4578-379f-4218-918f-768e0b5e6251)
 
-the above code create a new TUN interface suz0 ip address | grep lin0
+the above code create a new TUN interface lin0 ip address | grep lin0
 
 ![image](https://github.com/giridharan-6701/VPN_ASSIGNMENT/assets/94190302/6ad4b3ec-9b46-4ec2-9113-499db89cd44c)
 
